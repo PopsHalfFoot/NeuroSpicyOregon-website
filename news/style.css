@@ -282,6 +282,10 @@
     align-items: center;
 }
 
+.news-card-verizon .news-card-featured-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+}
+
 .news-card-image {
     margin: 0;
     overflow: hidden;
@@ -448,7 +452,8 @@
 }
 
 @media (max-width: 820px) {
-    .news-card-featured-grid {
+    .news-card-featured-grid,
+    .news-card-verizon .news-card-featured-grid {
         grid-template-columns: 1fr;
     }
 
